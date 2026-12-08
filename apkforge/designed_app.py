@@ -1,7 +1,7 @@
 """Clean redesign — minimal dark grey/black, Workshop + Forge.
 
 **Workshop** (decompiled-APK editing) + **Forge** (forging + offensive
-security). All subtabs live under Forge. CLI + authorized-use-only gate
+security). All subtabs live under Forge. CLI
 preserved. Files are picked with the OS default file dialog / file manager.
 """
 
@@ -53,13 +53,6 @@ QMainWindow { background:#000000; }
 
 
 def _simplify_texts(root: QWidget) -> None:
-    """Hide only explicitly decorative labels; never hide by word count.
-
-    A verbose label is often an important warning or hint.  The old heuristic
-    hid any label over seven words and stripped long tooltips, which could
-    silently remove safety-relevant text.  Now only labels tagged with a
-    decorative role are hidden, and tooltips are left intact.
-    """
     try:
         from PyQt6.QtWidgets import QLabel
 
