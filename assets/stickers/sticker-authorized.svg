@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Authorized use only sticker">
+  <rect x="8" y="8" width="624" height="284" rx="24" fill="#ff7b35"/>
+  <rect x="18" y="18" width="604" height="264" rx="18" fill="#0d1117"/>
+  <g transform="translate(34,58) scale(0.34)">
+    <g fill="#c9d1d9">
+      <path d="M96 244h224v26H96z"/><path d="M96 248l-46 10 46 12z"/>
+      <path d="M150 270h116l-14 60H164z"/><path d="M136 330h144v22H136z"/><path d="M124 352h168v16H124z"/>
+    </g>
+    <g fill="#a8e6a1">
+      <path d="M162 196l-16-44 8-3 18 44z"/><path d="M238 196l16-44-8-3-18 44z"/>
+      <circle cx="152" cy="148" r="8"/><circle cx="256" cy="148" r="8"/>
+      <path d="M136 244a64 64 0 0 1 128 0z"/>
+    </g>
+    <g transform="translate(196,160) rotate(35)">
+      <rect x="-7" y="-150" width="14" height="150" rx="6" fill="#b07a4a"/>
+      <rect x="-42" y="-30" width="84" height="34" rx="5" fill="#aab3bd"/>
+    </g>
+  </g>
+  <text x="250" y="130" font-family="DejaVu Sans Mono, monospace" font-size="40" font-weight="bold" fill="#ff7b35">AUTHORIZED</text>
+  <text x="250" y="180" font-family="DejaVu Sans Mono, monospace" font-size="40" font-weight="bold" fill="#e6edf3">USE ONLY</text>
+  <text x="254" y="224" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#8b949e">signed Rules of Engagement required</text>
+</svg>

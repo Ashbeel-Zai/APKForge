@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="inline vs stealth sticker">
+  <rect width="760" height="300" rx="24" fill="#0d1117" stroke="#30363d" stroke-width="4"/>
+  <text x="380" y="52" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="bold" fill="#e6edf3">TWO PIPELINES. ONE COMMAND.</text>
+
+  <rect x="30" y="80" width="330" height="190" rx="14" fill="#161b22" stroke="#ff7b35" stroke-width="3"/>
+  <text x="195" y="120" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold" fill="#ff7b35">inline</text>
+  <text x="195" y="156" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#c9d1d9">payload copied into dex</text>
+  <text x="195" y="188" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#c9d1d9">no extra SDK needed</text>
+  <text x="195" y="228" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#8b949e">the original workflow</text>
+
+  <rect x="400" y="80" width="330" height="190" rx="14" fill="#161b22" stroke="#a8e6a1" stroke-width="3"/>
+  <text x="565" y="120" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="bold" fill="#a8e6a1">stealth</text>
+  <text x="565" y="156" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#c9d1d9">sealed blob, obfuscated loader</text>
+  <text x="565" y="188" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#c9d1d9">persists across reboot</text>
+  <text x="565" y="228" text-anchor="middle" font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#8b949e">needs javac + android.jar + d8</text>
+</svg>

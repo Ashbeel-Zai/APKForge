@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="apkforge">
+  <!-- black field, crisp white frame -->
+  <rect width="512" height="512" rx="56" fill="#000000"/>
+  <rect x="16" y="16" width="480" height="480" rx="44" fill="none" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- corner registration ticks -->
+  <g stroke="#ffffff" stroke-width="4" opacity="0.55">
+    <path d="M56 44v26M44 56h26M456 44v26M444 56h26M56 444v26M44 456h26M456 444v26M444 456h26"/>
+  </g>
+
+  <!-- hexagonal forge seal -->
+  <path d="M256 84 402 170 402 342 256 428 110 342 110 170Z"
+        fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M256 106 383 183 383 329 256 406 129 329 129 183Z"
+        fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" opacity="0.45"/>
+
+  <!-- angular monogram: two struts meeting at a peak -->
+  <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M182 328 256 168 330 328"/>
+  </g>
+
+  <!-- molten seam: the forge itself -->
+  <rect x="202" y="258" width="108" height="16" rx="8" fill="#ff7b35"/>
+  <circle cx="256" cy="150" r="9" fill="#ff7b35"/>
+
+  <!-- small strike sparks -->
+  <g fill="#ff7b35">
+    <rect x="150" y="150" width="8" height="8"/>
+    <rect x="354" y="150" width="8" height="8"/>
+    <rect x="256" y="96" width="8" height="8"/>
+  </g>
+</svg>
