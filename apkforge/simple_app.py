@@ -1,23 +1,4 @@
-"""Workshop tab + shared Qt front-end pieces.
-
-CLASSIC_QSS is the base dark-grey stylesheet (black borders, light text).
-DESIGNED_QSS in designed_app.py layers the two-tab layout tweaks on top of it.
-
-The Workshop page is a single surface:
-
-    [Decompile APK] [Open Decompiled APK folder] [Open in file manager]
-    +--------------------------------------------------------------+
-    | file tree                |  editor (line numbers, Ctrl+S)     |
-    |                          |  Save / Undo / Redo / Compare /     |
-    |                          |  Beautify                           |
-    +--------------------------------------------------------------+
-    | PERMISSIONS  quick buttons + custom add + remove             |
-    +--------------------------------------------------------------+
-    | [authorized] [Rebuild & Sign APK]  output: ...                |
-
-Paths are picked with the OS default file dialog (QFileDialog), never typed
-into entry fields.
-"""
+#Note: extra file
 
 from __future__ import annotations
 
